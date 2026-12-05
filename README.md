@@ -1,8 +1,8 @@
-# GenAI Content Transformation Platform-
+# GenAI Content Transformation Platform
 
 A Streamlit application that transforms uploaded or pasted content into summaries, quizzes, study questions, structured reports, study notes and simplified explanations using Google Gemini.
 
-### Features
+### Features-
 - Upload PDF and TXT files or paste text
 - Gemini-powered content transformations
 - Specialized prompt routing for each output type
