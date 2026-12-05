@@ -1,8 +1,8 @@
-# GenAI Content Transformation Platform-
+### -GenAI Content Transformation Platform-
 
 A Streamlit application that transforms uploaded or pasted content into summaries, quizzes, study questions, structured reports, study notes and simplified explanations using Google Gemini.
 
-## Features
+### Features
 - Upload PDF and TXT files or paste text
 - Gemini-powered content transformations
 - Specialized prompt routing for each output type
@@ -11,13 +11,13 @@ A Streamlit application that transforms uploaded or pasted content into summarie
 - Premium dark Streamlit interface
 
 
-## Requirements-
+### Requirements-
 - Python 3.10 or newer
 - Google AI Studio API key
 - Internet connection for Gemini API calls
 
 
-## Windows setup (VS Code / PowerShell)
+### Windows setup (VS Code / PowerShell)
 
 1. Extract the ZIP and open the project folder in VS Code.
 2. Open the terminal in the project folder.
@@ -70,7 +70,7 @@ A Streamlit application that transforms uploaded or pasted content into summarie
 
 9. Open the local address printed in the terminal (normally http://localhost:8501).
 
-## Project structure-
+### Project structure-
 
 ```text
 GenAI-Content-Transformation-Platform/
@@ -92,7 +92,7 @@ GenAI-Content-Transformation-Platform/
 
 
 
-## Notes and limitations-
+### Notes and limitations-
 - The first version supports text-based PDFs. Scanned PDFs need OCR, which is not included.
 - Long documents are currently limited to the first 45,000 characters sent to the model.
 - AI-generated content can contain errors. Review results before submitting or relying on them.
