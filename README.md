@@ -79,7 +79,7 @@ GenAI-Content-Transformation-Platform/
 └── README.md
 ```
 
-## Notes and limitations
+## Notes and limitations-
 - The first version supports text-based PDFs. Scanned PDFs need OCR, which is not included.
 - Long documents are currently limited to the first 45,000 characters sent to the model.
 - AI-generated content can contain errors. Review results before submitting or relying on them.
