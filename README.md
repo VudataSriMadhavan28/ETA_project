@@ -87,4 +87,4 @@ GenAI-Content-Transformation-Platform/
 - Gemini API availability, model names, quotas and billing are controlled by Google and may change. If the configured model is unavailable for your account, choose a currently available Flash model in Google AI Studio and update `GEMINI_MODEL`.
 
 ## Architecture
-The manager agent routes the selected task to a specialized prompt builder. A shared Gemini client executes the request. SQLite stores completed outputs. This is a lightweight agent-style workflow, not an autonomous multi-agent system.
+The manager agent routes the selected task to a specialized prompt builder. A shared Gemini client executes the request. SQLite stores completed outputs. This is a lightweight agent-style workflow, not an autonomous multi-agent.
